@@ -1,0 +1,8 @@
+{
+  "appId": "com.droidforge.facturenao",
+  "appName": "FactureNao",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
